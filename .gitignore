@@ -1,0 +1,19 @@
+# API Keys
+deepseek_api_key.txt
+qwen_api_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
