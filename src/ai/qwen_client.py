@@ -119,9 +119,9 @@ def vision_chat_multi(images_base64: list[str], prompt: str, model: str = None) 
 
 def check_qwen_status() -> dict:
     """检查 Qwen API 连接状态"""
+    import sys
     try:
         key = _load_qwen_key()
-        import sys
         print(f"[Qwen] Key loaded: {key[:15]}...", file=sys.stderr, flush=True)
         return {"ok": True, "message": "Qwen API connected", "model": QWEN_VISION_MODEL}
     except Exception as e:
